@@ -206,59 +206,96 @@
 
     <div class="hero">
         <h1>Kebijakan Privasi</h1>
-        <p>Terakhir diperbarui: 27 Juli 2026</p>
+        <p>Privasi pengguna merupakan salah satu prioritas utama InkuSense. Halaman ini menjelaskan jenis informasi yang dikumpulkan, tujuan penggunaannya, cara penyimpanan data, serta komitmen kami dalam menjaga keamanan informasi pengguna.</p>
     </div>
 
     <div class="container">
         <div class="glass-card">
-            
-            <div class="section">
-                <p>Selamat datang di <strong>InkuSense</strong>. Kami sangat menghargai privasi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda saat menggunakan aplikasi InkuSense.</p>
-            </div>
 
             <div class="section">
-                <h2>1. Informasi yang Kami Kumpulkan</h2>
-                <p>Untuk memberikan pengalaman fitur yang maksimal (seperti IsyaratKu, CaptionKu, dan JadwalKu), InkuSense meminta beberapa akses perangkat:</p>
+                <h2>1. Informasi yang Dikumpulkan</h2>
+                <p>InkuSense hanya mengumpulkan informasi yang diperlukan agar aplikasi dapat berjalan dengan baik. Informasi yang dapat dikumpulkan meliputi:</p>
                 <ul>
-                    <li><strong>Akses Kamera (Camera):</strong> Digunakan secara langsung (real-time) untuk mendeteksi gestur bahasa isyarat menggunakan kecerdasan buatan.</li>
-                    <li><strong>Akses Mikrofon (Microphone):</strong> Digunakan untuk fitur <i>Speech-to-Text</i> (mengubah suara menjadi teks caption).</li>
-                    <li><strong>Penyimpanan Lokal (Storage):</strong> Digunakan untuk menyimpan pengaturan nada dering alarm, data jadwal, dan riwayat aktivitas secara luring (offline) di perangkat Anda.</li>
-                    <li><strong>Informasi Akun (Autentikasi):</strong> Kami menggunakan layanan otentikasi Google Sign-In melalui Supabase. Kami hanya menyimpan Nama dan Alamat Email Anda untuk keperluan profil aplikasi.</li>
+                    <li>Nama pengguna.</li>
+                    <li>Alamat email.</li>
+                    <li>Foto profil (jika ditambahkan oleh pengguna).</li>
+                    <li>Riwayat penggunaan fitur yang tersimpan pada akun.</li>
+                    <li>Informasi perangkat yang diperlukan untuk mendukung fungsi aplikasi.</li>
                 </ul>
+                <p>Aplikasi tidak mengumpulkan informasi pribadi di luar kebutuhan operasional aplikasi.</p>
             </div>
 
             <div class="section">
-                <h2>2. Bagaimana Kami Memproses Data Anda?</h2>
+                <h2>2. Penggunaan Informasi</h2>
+                <p>Informasi yang dikumpulkan digunakan untuk:</p>
+                <ul>
+                    <li>Mengelola akun pengguna.</li>
+                    <li>Menyimpan riwayat penggunaan aplikasi.</li>
+                    <li>Menampilkan informasi profil pengguna.</li>
+                    <li>Meningkatkan kualitas layanan dan performa aplikasi.</li>
+                    <li>Membantu proses pengembangan fitur di masa mendatang.</li>
+                </ul>
+                <p>Informasi pengguna tidak digunakan untuk tujuan pemasaran tanpa persetujuan pengguna.</p>
+            </div>
+
+            <div class="section">
+                <h2>3. Pemrosesan & Penyimpanan Data</h2>
                 <div class="highlight-box">
-                    <p><strong>Privasi AI (Pemrosesan Lokal)</strong><br>
-                    Kami <strong>TIDAK PERNAH</strong> merekam, menyimpan, atau mengirimkan rekaman video wajah maupun suara Anda ke server kami. Seluruh pemrosesan kecerdasan buatan (seperti MediaPipe Hand Landmarker untuk deteksi isyarat) dilakukan <strong>100% secara lokal di dalam perangkat (HP) Anda</strong>.</p>
+                    <p><strong>Privasi AI (Pemrosesan Lokal):</strong><br>
+                    Kami TIDAK PERNAH merekam, menyimpan, atau mengirimkan rekaman video wajah maupun suara Anda ke server kami. Seluruh pemrosesan kecerdasan buatan dilakukan 100% secara lokal di perangkat Anda.</p>
                 </div>
+                <p><strong>Penyimpanan Cloud:</strong><br>
+                Data profil (nama, email) disimpan menggunakan layanan Supabase yang dilindungi dengan mekanisme keamanan standar industri.</p>
             </div>
 
             <div class="section">
-                <h2>3. Layanan Pihak Ketiga</h2>
-                <p>Aplikasi kami mungkin menggunakan layanan pihak ketiga yang dapat mengumpulkan informasi yang digunakan untuk mengidentifikasi Anda. Layanan pihak ketiga yang kami gunakan meliputi:</p>
+                <h2>4. Izin Aplikasi & Alarm</h2>
+                <p>Untuk menjalankan fitur InkuSense, kami memerlukan izin perangkat:</p>
                 <ul>
-                    <li>Google Play Services</li>
-                    <li>Supabase Auth (Otentikasi)</li>
-                    <li>Flutter Text-to-Speech (Google TTS Engine)</li>
+                    <li>Kamera untuk mendeteksi bahasa isyarat.</li>
+                    <li>Mikrofon untuk fitur Speech-to-Text.</li>
+                    <li>Penyimpanan lokal untuk mengubah profil.</li>
+                    <li>Alarm Tepat Waktu (USE_EXACT_ALARM) khusus untuk fitur JadwalKu, agar pengingat berbunyi tepat pada waktunya secara presisi.</li>
                 </ul>
-            </div>
-
-            <div class="section">
-                <h2>4. Izin Alarm Tepat Waktu (Exact Alarm)</h2>
-                <p>InkuSense menggunakan izin <code>USE_EXACT_ALARM</code> pada perangkat Android secara eksklusif untuk fitur <strong>JadwalKu</strong>. Hal ini bertujuan agar aplikasi dapat memberikan notifikasi pengingat aktivitas dengan ketepatan waktu tinggi sesuai dengan jadwal yang telah Anda tetapkan secara presisi.</p>
+                <p>Seluruh izin hanya digunakan secara ketat sesuai fungsi yang tersedia.</p>
             </div>
 
             <div class="section">
                 <h2>5. Keamanan Data</h2>
-                <p>Kami sangat menghargai kepercayaan Anda dalam memberikan Informasi Pribadi Anda, sehingga kami berusaha keras menggunakan cara yang diterima secara komersial untuk melindunginya. Namun, perlu diingat bahwa tidak ada metode transmisi melalui internet, atau metode penyimpanan elektronik yang 100% aman dan andal, dan kami tidak dapat menjamin keamanan mutlaknya.</p>
+                <p>InkuSense berupaya menjaga keamanan informasi pengguna dengan menerapkan mekanisme penyimpanan data yang sesuai.</p>
+                <p>Meskipun demikian, tidak ada sistem yang dapat menjamin keamanan secara mutlak. Oleh karena itu, pengguna juga disarankan untuk menjaga kerahasiaan akun dan informasi login masing-masing.</p>
             </div>
 
             <div class="section">
-                <h2>6. Hubungi Kami</h2>
-                <p>Jika Anda memiliki pertanyaan atau saran mengenai Kebijakan Privasi kami, jangan ragu untuk menghubungi kami di:</p>
-                <p><strong>Email:</strong> support@inkusense.app <i>(Ganti dengan email asli Anda)</i></p>
+                <h2>6. Layanan Pihak Ketiga</h2>
+                <p>Aplikasi kami menggunakan layanan pihak ketiga berikut untuk beroperasi:</p>
+                <ul>
+                    <li>Google Play Services</li>
+                    <li>Supabase Auth (Otentikasi)</li>
+                    <li>Flutter Text-to-Speech (Google TTS)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Hak Pengguna</h2>
+                <p>Pengguna memiliki hak untuk:</p>
+                <ul>
+                    <li>Melihat informasi akun.</li>
+                    <li>Memperbarui informasi profil.</li>
+                    <li>Menghapus akun sesuai mekanisme yang tersedia.</li>
+                    <li>Menghubungi pengembang apabila memiliki pertanyaan mengenai data pribadi.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Perubahan Kebijakan Privasi</h2>
+                <p>Kebijakan Privasi ini dapat diperbarui sewaktu-waktu apabila terdapat perubahan pada layanan maupun fitur aplikasi.</p>
+                <p>Versi terbaru akan selalu tersedia pada halaman ini sehingga pengguna dapat mengetahui informasi kebijakan yang berlaku.</p>
+            </div>
+
+            <div class="section" style="text-align: center; margin-top: 60px;">
+                <p><strong>Terakhir diperbarui: Juli 2026</strong><br>
+                © 2026 InkuSense. Seluruh hak cipta dilindungi.</p>
             </div>
 
         </div>
